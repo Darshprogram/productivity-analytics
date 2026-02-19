@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Productivity Analytics Engine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Productivity Analytics Engine</h1>
+  <p class="subtitle">Track performance. Measure discipline. Improve daily.</p>
+
+  <!-- GOALS -->
+  <div class="card">
+    <h2>Set Daily Goals</h2>
+    <input type="number" id="goalTasks" placeholder="Target Tasks">
+    <input type="number" id="goalFocus" placeholder="Target Focus Minutes">
+    <input type="number" id="goalHabit" placeholder="Target Habit %">
+    <button onclick="saveGoals()">Save Goals</button>
+    <p id="goalFeedback" class="feedback"></p>
+  </div>
+
+  <!-- DAILY LOG -->
+  <div class="card">
+    <h2>Add Daily Log</h2>
+    <input type="date" id="date">
+    <input type="number" id="tasks" placeholder="Tasks Completed">
+    <input type="number" id="focus" placeholder="Focus Minutes">
+    <input type="number" id="habit" placeholder="Habit %">
+    <input type="number" id="missed" placeholder="Missed Tasks">
+    <input type="text" id="note" placeholder="Notes (optional)">
+    <button onclick="addLog()">Add Log</button>
+    <p id="logFeedback" class="feedback"></p>
+  </div>
+
+  <!-- STREAK -->
+  <div class="streak-card">
+    🔥 Current Streak: <span id="streak">0</span> days
+  </div>
+
+  <!-- HEATMAP -->
+  <div class="card">
+    <h2>Calendar Heatmap (Last 30 Days)</h2>
+    <div id="heatmap" class="heatmap"></div>
+  </div>
+
+  <!-- LOG HISTORY -->
+  <div class="card">
+    <h2>Log History</h2>
+    <div id="logs"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

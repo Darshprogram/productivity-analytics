@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-02-10",
+    "tasksCompleted": 4,
+    "focusMinutes": 90,
+    "habitConsistency": 0.8,
+    "highPriorityMissed": 1,
+    "performanceScore": 83
+  },
+  {
+    "date": "2026-02-11",
+    "tasksCompleted": 6,
+    "focusMinutes": 140,
+    "habitConsistency": 0.9,
+    "highPriorityMissed": 0,
+    "performanceScore": 133
+  },
+  {
+    "date": "2026-02-12",
+    "tasksCompleted": 3,
+    "focusMinutes": 60,
+    "habitConsistency": 0.7,
+    "highPriorityMissed": 2,
+    "performanceScore": 47
+  }
+]
